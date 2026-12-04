@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+presentacion/config_demo.js
+datos/
+resultados_ml/
+evaluacion_ml/
+*.log

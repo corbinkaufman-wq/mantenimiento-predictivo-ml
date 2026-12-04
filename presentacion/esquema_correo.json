@@ -1,0 +1,70 @@
+{
+  "type": "object",
+  "properties": {
+    "caso": {
+      "type": "string"
+    },
+    "grupo": {
+      "type": "string"
+    },
+    "equipo": {
+      "type": "string"
+    },
+    "modo_falla": {
+      "type": "string"
+    },
+    "tipo_indicador": {
+      "type": "string"
+    },
+    "accion_sugerida": {
+      "type": "string"
+    },
+    "leyenda": {
+      "type": "string"
+    },
+    "asunto": {
+      "type": "string"
+    },
+    "cuerpo_html": {
+      "type": "string"
+    },
+    "valor_indicador": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "horas_estimadas": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "plazo_proveedor_h": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "repuesto": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hora_alerta_h": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "caso",
+    "grupo",
+    "equipo",
+    "modo_falla",
+    "accion_sugerida",
+    "hora_alerta_h",
+    "leyenda",
+    "asunto",
+    "cuerpo_html"
+  ]
+}
